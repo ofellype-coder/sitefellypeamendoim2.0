@@ -1,0 +1,41 @@
+/* Efeitos Globais e Otimizações de Performance */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Suporte a animações suaves de entrada */
+.fade-in-element {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-element.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Customização fina para o modo escuro opcional (Preparação via CSS Variables caso adicione futuramente) */
+:root {
+  --agro-dark: #14342B;
+  --agro-green: #2E7D32;
+  --agro-tech: #0284C7;
+}
+
+/* Customizações de scrollbar para manter a interface premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #14342B;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2E7D32;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0284C7;
+}

@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroTech Solutions | Transformando o Agro com Inteligência</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        agro: {
+                            dark: '#14342B',
+                            green: '#2E7D32',
+                            tech: '#0284C7',
+                            light: '#F4F7F5'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-agro-light text-slate-800 font-sans antialiased">
+
+    <nav class="bg-agro-dark text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <i data-lucide="sprout" class="text-agro-green w-8 h-8"></i>
+                <span class="text-xl font-bold tracking-wider">AGRO<span class="text-agro-tech">TECH</span></span>
+            </div>
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm">
+                <a href="#desafios" class="hover:text-agro-green transition">Desafios</a>
+                <a href="#solucoes" class="hover:text-agro-green transition">Soluções</a>
+                <a href="#tecnologia" class="hover:text-agro-green transition">Tecnologia</a>
+                <a href="#beneficios" class="hover:text-agro-green transition">Benefícios</a>
+                <a href="#blog" class="hover:text-agro-green transition">Blog</a>
+                <a href="#" class="bg-agro-tech hover:bg-sky-600 px-4 py-2 rounded-lg transition">Área do Produtor</a>
+            </div>
+            <button class="md:hidden text-white">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <section class="relative bg-agro-dark text-white overflow-hidden py-24 lg:py-32">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?q=80&w=2070')] bg-cover bg-center"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-agro-tech font-semibold tracking-wider uppercase text-sm block mb-3">A Revolução Digital no Campo</span>
+                <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-none mb-6">
+                    Transformando o Agro com <span class="text-agro-green">Tecnologia</span>, Inteligência e Sustentabilidade
+                </h1>
+                <p class="text-lg text-slate-300 mb-8 max-w-xl">
+                    Uma plataforma completa para aumentar a produtividade, reduzir custos e preparar sua propriedade para os desafios do futuro.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#cta" class="bg-agro-green hover:bg-green-700 text-center px-6 py-3.5 rounded-xl font-semibold shadow-lg transition flex items-center justify-center gap-2">
+                        Solicitar Demonstração <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="https://wa.me/5517982066684" target="_blank" class="border border-slate-500 hover:border-white text-center px-6 py-3.5 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4"></i> (17) 98206-6684
+                    </a>
+                </div>
+            </div>
+            <div class="relative flex justify-center">
+                <div class="bg-slate-900/80 backdrop-blur-md p-6 rounded-2xl border border-slate-700 w-full max-w-md shadow-2xl relative">
+                    <div class="absolute -top-6 -left-6 bg-agro-tech p-3 rounded-xl shadow-lg animate-bounce">
+                        <i data-lucide="drone" class="w-6 h-6 text-white"></i>
+                    </div>
+                    <div class="flex justify-between items-center mb-6 border-b border-slate-700 pb-3">
+                        <span class="text-xs font-mono text-slate-400">MONITORAMENTO VIA SATÉLITE // ATIVO</span>
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="h-32 bg-gradient-to-br from-emerald-950 to-slate-900 rounded-xl p-4 flex flex-col justify-between border border-emerald-500/30">
+                            <span class="text-xs text-emerald-400 font-semibold">Produtividade Estimada</span>
+                            <span class="text-3xl font-bold font-mono text-white">+24.5%</span>
+                            <div class="w-full bg-slate-800 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-emerald-500 h-full w-4/5"></div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-slate-800/50 p-3 rounded-xl border border-slate-700">
+                                <p class="text-xs text-slate-400">Umidade do Solo</p>
+                                <p class="text-lg font-bold font-mono mt-1 text-sky-400">68%</p>
+                            </div>
+                            <div class="bg-slate-800/50 p-3 rounded-xl border border-slate-700">
+                                <p class="text-xs text-slate-400">Alerta Climático</p>
+                                <p class="text-sm font-bold mt-1 text-amber-400">Sem riscos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="desafios" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-agro-dark mb-4">Os Grandes Desafios do Agro Atual</h2>
+            <p class="text-slate-600">O mercado exige cada vez mais eficiência. Identificamos e mitigamos os gargalos que barram o crescimento do produtor brasileiro.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-red-50 text-red-600 rounded-xl h-fit"><i data-lucide="trending-up"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Altos custos de produção</h3><p class="text-sm text-slate-500">Insumos e operações ineficientes corroem a margem de lucro.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-amber-50 text-amber-600 rounded-xl h-fit"><i data-lucide="cloud-lightning"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Instabilidade Climática</h3><p class="text-sm text-slate-500">Falta de previsibilidade gera quebras de safra severas.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-orange-50 text-orange-600 rounded-xl h-fit"><i data-lucide="users"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Escassez de Mão de Obra</h3><p class="text-sm text-slate-500">Dificuldade em encontrar e manter operadores qualificados.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-blue-50 text-blue-600 rounded-xl h-fit"><i data-lucide="droplet"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Desperdício de Recursos</h3><p class="text-sm text-slate-500">Uso irracional de água, defensivos e combustível fóssil.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-emerald-50 text-emerald-600 rounded-xl h-fit"><i data-lucide="landmark"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Crédito e Seguros Burocráticos</h3><p class="text-sm text-slate-500">Processos lentos atrasam o planejamento de safra.</p></div>
+            </div>
+            <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-100 flex gap-4">
+                <div class="p-3 bg-indigo-50 text-indigo-600 rounded-xl h-fit"><i data-lucide="truck"></i></div>
+                <div><h3 class="font-bold text-lg mb-1">Logística Ineficiente</h3><p class="text-sm text-slate-500">Perdas pós-colheita volumosas por gargalos no transporte.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucoes" class="bg-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl font-bold text-agro-dark mb-4">Soluções de Ponta a Ponta</h2>
+                <p class="text-slate-600">Módulos integrados para gerenciar, proteger e escalar sua operação agrícola.</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-100 text-agro-green rounded-xl flex items-center justify-center mb-6 group-hover:bg-agro-green group-hover:text-white transition">
+                            <i data-lucide="satellite"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Agricultura de Precisão</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Sensores IoT inteligentes, monitoramento preciso via satélite, mapas detalhados de fertilidade e aplicação localizada com drones.</p>
+                    </div>
+                    <a href="#" class="text-agro-green font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-sky-100 text-agro-tech rounded-xl flex items-center justify-center mb-6 group-hover:bg-agro-tech group-hover:text-white transition">
+                            <i data-lucide="bar-chart-3"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Gestão Inteligente</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Controle financeiro rigoroso, gestão exata de custos por talhão, planejamento completo de safra e relatórios automatizados.</p>
+                    </div>
+                    <a href="#" class="text-agro-tech font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-teal-100 text-teal-600 rounded-xl flex items-center justify-center mb-6 group-hover:bg-teal-600 group-hover:text-white transition">
+                            <i data-lucide="leaf"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Sustentabilidade (ESG)</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Gestão hídrica otimizada, planos de recuperação biológica de solos, neutralização de carbono e rastreabilidade total para exportação.</p>
+                    </div>
+                    <a href="#" class="text-teal-600 font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center mb-6 group-hover:bg-amber-600 group-hover:text-white transition">
+                            <i data-lucide="cloud-sun"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Inteligência Climática</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Modelos meteorológicos hiper-locais com previsões avançadas e alertas automatizados de geadas, veranicos ou tempestades.</p>
+                    </div>
+                    <a href="#" class="text-amber-600 font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:bg-purple-600 group-hover:text-white transition">
+                            <i data-lucide="wallet"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Crédito e Seguros</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Simulador integrado de linhas de crédito rural, conexão imediata com os principais bancos e gestão ágil de apólices de seguro.</p>
+                    </div>
+                    <a href="#" class="text-purple-600 font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+                <div class="group border border-slate-200 p-6 rounded-2xl hover:border-agro-green hover:shadow-xl transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i data-lucide="package"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-agro-dark mb-3">Logística & Estoque</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed mb-4">Monitoramento de silos em tempo real, roteirização inteligente de frotas e mitigação severa de perdas no pós-colheita.</p>
+                    </div>
+                    <a href="#" class="text-blue-600 font-semibold text-sm flex items-center gap-2 group-hover:translate-x-1 transition">Saiba mais <i data-lucide="chevron-right" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="py-20 bg-agro-dark text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Arquitetura Tecnológica de Alta Performance</h2>
+                <p class="text-slate-300 mb-6">Nossa plataforma consolida dados complexos do campo e os transforma em ações práticas através de algoritmos avançados de Inteligência Artificial e IoT.</p>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="cpu" class="text-agro-tech w-5 h-5 mt-1"></i>
+                        <div><h4 class="font-bold">Machine Learning & Big Data</h4><p class="text-sm text-slate-400">Análise preditiva de pragas e estimativas de colheita ultra-precisas.</p></div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i data-lucide="wifi" class="text-agro-green w-5 h-5 mt-1"></i>
+                        <div><h4 class="font-bold">Sensoriamento Remoto & IoT</h4><p class="text-sm text-slate-400">Conectividade robusta no campo com sensores de telemetria em maquinários.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-inner">
+                <div class="flex items-center justify-between mb-4 border-b border-slate-800 pb-2">
+                    <span class="text-sm font-semibold text-slate-400">Fluxo de Dados IA (Real-time)</span>
+                    <span class="text-xs bg-agro-green/20 text-agro-green px-2 py-0.5 rounded">ONLINE</span>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex justify-between text-xs font-mono text-slate-400"><span>Análise de solo #14</span><span class="text-agro-tech">Processado (98%)</span></div>
+                    <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div class="bg-agro-tech h-full w-[98%]"></div></div>
+                    <div class="flex justify-between text-xs font-mono text-slate-400"><span>Mapeamento de Pragas</span><span class="text-agro-green">Concluído</span></div>
+                    <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden"><div class="bg-agro-green h-full w-full"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="text-3xl font-bold text-agro-dark mb-4">Resultados Reais Centrados na sua Margem</h2>
+        </div>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 text-center">
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <span class="text-4xl font-extrabold text-agro-green block mb-2">Até 30%</span>
+                <h4 class="font-bold text-lg text-agro-dark mb-2">Redução de Custos</h4>
+                <p class="text-sm text-slate-500">Economia real em insumos, combustíveis e manutenção preditiva do maquinário.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <span class="text-4xl font-extrabold text-agro-tech block mb-2">+Hectares</span>
+                <h4 class="font-bold text-lg text-agro-dark mb-2">Maior Produtividade</h4>
+                <p class="text-sm text-slate-500">Maximização do potencial genético da semente em cada metro quadrado.</p>
+            </div>
+            <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                <span class="text-4xl font-extrabold text-emerald-700 block mb-2">100%</span>
+                <h4 class="font-bold text-lg text-agro-dark mb-2">Dados Centralizados</h4>
+                <p class="text-sm text-slate-500">Esqueça as planilhas soltas. Toda a sua fazenda na palma da sua mão.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-agro-green text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+            <div>
+                <span class="text-3xl sm:text-4xl font-black block mb-1 counter" data-target="250000">0</span>
+                <p class="text-sm text-emerald-100 font-medium">Hectares Monitorados</p>
+            </div>
+            <div>
+                <span class="text-3xl sm:text-4xl font-black block mb-1 counter" data-target="1200">0</span>
+                <p class="text-sm text-emerald-100 font-medium">Produtores Atendidos</p>
+            </div>
+            <div>
+                <span class="text-3xl sm:text-4xl font-black block mb-1"><span class="counter" data-target="30">0</span>%</span>
+                <p class="text-sm text-emerald-100 font-medium">Redução Média de Custos</p>
+            </div>
+            <div>
+                <span class="text-3xl sm:text-4xl font-black block mb-1"><span class="counter" data-target="50">0</span>GB+</span>
+                <p class="text-sm text-emerald-100 font-medium">Dados Processados/Dia</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-agro-dark text-center mb-16">Quem Confia, Colhe Resultados</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-agro-light p-6 rounded-2xl relative">
+                    <p class="text-slate-600 italic mb-4">"Com o monitoramento via satélite e alertas de geada, conseguimos proteger nossa safra de café a tempo. A redução de custos operacionais pagou a plataforma no primeiro semestre."</p>
+                    <h5 class="font-bold text-agro-dark">Ricardo Krause</h5>
+                    <span class="text-xs text-slate-400">Produtor de Grãos - MT</span>
+                </div>
+                <div class="bg-agro-light p-6 rounded-2xl relative">
+                    <p class="text-slate-600 italic mb-4">"A rastreabilidade gerada pela plataforma abriu as portas para exportarmos nossa produção para a Europa sob rígidos critérios de sustentabilidade."</p>
+                    <h5 class="font-bold text-agro-dark">Juliana Schmidt</h5>
+                    <span class="text-xs text-slate-400">Diretora de Cooperativa - PR</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-agro-dark text-center mb-12">Inteligência de Mercado & Campo</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-100">
+                <div class="h-48 bg-slate-200 bg-[url('https://images.unsplash.com/photo-1592982537447-7440770cbfc9?q=80&w=500')] bg-cover"></div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-agro-green uppercase">Agricultura de Precisão</span>
+                    <h4 class="font-bold text-lg text-agro-dark mt-2 mb-3">Como os drones estão reduzindo a aplicação de defensivos em até 40%</h4>
+                    <a href="#" class="text-sm font-semibold text-agro-tech hover:underline">Ler artigo</a>
+                </div>
+            </article>
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-100">
+                <div class="h-48 bg-slate-200 bg-[url('https://images.unsplash.com/photo-1593113598332-cd288d649433?q=80&w=500')] bg-cover"></div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-purple-600 uppercase">Crédito Rural</span>
+                    <h4 class="font-bold text-lg text-agro-dark mt-2 mb-3">Plano Safra: Passos essenciais para garantir as melhores taxas</h4>
+                    <a href="#" class="text-sm font-semibold text-agro-tech hover:underline">Ler artigo</a>
+                </div>
+            </article>
+            <article class="bg-white rounded-xl overflow-hidden shadow-sm border border-slate-100">
+                <div class="h-48 bg-slate-200 bg-[url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=500')] bg-cover"></div>
+                <div class="p-6">
+                    <span class="text-xs font-bold text-teal-600 uppercase">Sustentabilidade</span>
+                    <h4 class="font-bold text-lg text-agro-dark mt-2 mb-3">O mercado de crédito de carbono e o produtor de soja no Brasil</h4>
+                    <a href="#" class="text-sm font-semibold text-agro-tech hover:underline">Ler artigo</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section id="cta" class="bg-agro-dark text-white py-20 relative overflow-hidden">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl sm:text-4xl font-extrabold mb-4">Leve sua propriedade para o próximo nível</h2>
+            <p class="text-slate-400 mb-8 max-w-lg mx-auto">Agende uma demonstração personalizada gratuita e veja na prática como podemos mudar o rumo da sua produtividade.</p>
+            
+            <form id="demo-form" class="bg-slate-900/60 p-8 rounded-2xl border border-slate-800 text-left max-w-lg mx-auto space-y-4">
+                <div>
+                    <label class="block text-xs uppercase font-bold tracking-wider text-slate-400 mb-1">Nome Completo</label>
+                    <input type="text" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-agro-green transition">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase font-bold tracking-wider text-slate-400 mb-1">E-mail Corporativo</label>
+                    <input type="email" required class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-agro-green transition">
+                </div>
+                <div>
+                    <label class="block text-xs uppercase font-bold tracking-wider text-slate-400 mb-1">WhatsApp de Contato</label>
+                    <input type="tel" required placeholder="(00) 00000-0000" class="w-full bg-slate-800 border border-slate-700 rounded-lg px-4 py-2.5 text-white focus:outline-none focus:border-agro-green transition">
+                </div>
+                <button type="submit" class="w-full bg-agro-green hover:bg-green-700 text-white font-bold py-3 rounded-lg shadow-lg transition">
+                    Agendar Demonstração Gratuita
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-4 gap-8 text-sm mb-12">
+            <div>
+                <div class="flex items-center gap-2 text-white font-bold mb-4">
+                    <i data-lucide="sprout" class="text-agro-green w-6 h-6"></i><span>AGRO<span class="text-agro-tech">TECH</span></span>
+                </div>
+                <p class="text-xs leading-relaxed text-slate-500">Liderança e tecnologia integrada impulsionando o agronegócio do futuro.</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-4">Soluções</h5>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#" class="hover:text-white transition">Agricultura de Precisão</a></li>
+                    <li><a href="#" class="hover:text-white transition">Gestão Inteligente</a></li>
+                    <li><a href="#" class="hover:text-white transition">Sustentabilidade</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-4">Empresa</h5>
+                <ul class="space-y-2 text-xs">
+                    <li><a href="#" class="hover:text-white transition">Sobre Nós</a></li>
+                    <li><a href="#" class="hover:text-white transition">Blog</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contato</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-white mb-4">Contato</h5>
+                <p class="text-xs text-slate-500 mb-2">contato@agrotech.com.br</p>
+                <div class="flex gap-4 text-white">
+                    <a href="#" class="hover:text-agro-green"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                    <a href="#" class="hover:text-agro-green"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-900 pt-6 flex flex-col sm:flex-row justify-between text-xs text-slate-600 gap-4">
+            <p>&copy; 2026 AgroTech Solutions. Todos os direitos reservados.</p>
+            <div class="flex gap-4">
+                <a href="#" class="hover:underline">Políticas de Privacidade</a>
+                <a href="#" class="hover:underline">Termos de Uso</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
